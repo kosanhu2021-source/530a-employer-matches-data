@@ -1,0 +1,2924 @@
+{
+ "meta": {
+  "compiledAt": "2026-12-06",
+  "schemaVersion": "0.2",
+  "disclaimer": "Independent reference. Not affiliated with the U.S. Department of the Treasury or trumpaccounts.gov. Not tax, legal, or investment advice.",
+  "lastSourceAudit": "2026-12-06"
+ },
+ "providers": [
+  {
+   "slug": "american-airlines",
+   "name": "American Airlines",
+   "nameShort": "American",
+   "aliases": [
+    "AA",
+    "AAL",
+    "American Airlines Group",
+    "American"
+   ],
+   "type": "employer",
+   "industry": "airline",
+   "hqState": "TX",
+   "status": "announced",
+   "firstAnnounced": "2026-11-20",
+   "lastVerified": "2026-11-29",
+   "confidence": "reported",
+   "summary": "Announced a $1,000 contribution to employees' children's Trump Accounts, matching employee contributions.",
+   "offers": [
+    {
+     "id": "aa-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "dollar_per_dollar",
+     "matchAmount": 1000,
+     "matchFormula": "$1 for $1, up to $1,000 per child",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "CNBC, 2026-11-20 — American Airlines announces Trump Accounts matching",
+       "url": null
+      },
+      {
+       "tier": "secondary",
+       "label": "Fox Business, 2026-11-20 — American Airlines to match $1,000 Trump Account benefit",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Employee eligibility class (full-time vs. all)",
+      "Minimum tenure",
+      "Whether enrollment is automatic or requires an action",
+      "Vesting schedule",
+      "Whether the match must be funded before December 31, 2026",
+      "Primary source for the program terms",
+      "Announcement date (conflicting third-party timelines)"
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "field": "offers.aa-2026.matchType",
+     "values": [
+      "dollar_per_dollar of employee contributions (this file)",
+      "match of the $1,000 federal seed contribution (trade coverage, 2026)"
+     ],
+     "note": "No primary document located. American has not published the program terms on its own newsroom. Until a primary source is found, treat both the amount structure and the announcement date as unverified."
+    }
+   ]
+  },
+  {
+   "slug": "delta-air-lines",
+   "name": "Delta Air Lines",
+   "nameShort": "Delta",
+   "aliases": [
+    "Delta",
+    "DAL",
+    "Delta Air Lines Inc"
+   ],
+   "type": "employer",
+   "industry": "airline",
+   "hqState": "GA",
+   "status": "announced",
+   "firstAnnounced": "2026-11-20",
+   "lastVerified": "2026-11-29",
+   "confidence": "confirmed",
+   "summary": "Matches the $1,000 federal seed contribution for eligible children of employees. This matches the Treasury deposit, not employee contributions.",
+   "offers": [
+    {
+     "id": "delta-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "federal_seed_match",
+     "matchAmount": 1000,
+     "matchFormula": "Matches the $1,000 federal seed contribution for eligible children of employees",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": "born_on_or_after_2025_01_01",
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "primary",
+       "label": "Delta News Hub — “Delta to match $1,000 in federal Trump Account seed money”",
+       "url": "https://news.delta.com/delta-match-1000-federal-trump-account-seed-money"
+      },
+      {
+       "tier": "secondary",
+       "label": "InsideFlyer, 2026-11-20 — American and Delta to match $1,000 child account contributions",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Employee eligibility class (full-time, hourly, subsidiary)",
+      "Whether the match repeats in later plan years",
+      "Claim process and deadline",
+      "Vesting"
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "field": "firstAnnounced",
+     "values": [
+      "2026-11-20 (this file)",
+      "2026-08-31 (third-party timeline)"
+     ],
+     "note": "Delta's own newsroom post does not state a publication date in our capture. Treat the announcement date as unresolved."
+    }
+   ]
+  },
+  {
+   "slug": "jpmorgan-chase",
+   "name": "JPMorgan Chase",
+   "nameShort": "Chase",
+   "aliases": [
+    "JPM",
+    "Chase",
+    "JPMorgan",
+    "JPMorganChase",
+    "Chase Bank"
+   ],
+   "type": "employer",
+   "industry": "bank",
+   "hqState": "NY",
+   "status": "live",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-11-29",
+   "confidence": "confirmed",
+   "summary": "$1,000 match per eligible child born 2025–2028 for U.S. employees, confirmed in the company's own press release.",
+   "offers": [
+    {
+     "id": "jpm-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "dollar_per_dollar",
+     "matchAmount": 1000,
+     "matchFormula": "Additional $1,000 per eligible child, matching the federal contribution",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": "full_time",
+     "minTenureMonths": null,
+     "childEligibility": "born_2025_2028",
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "primary",
+       "label": "JPMorganChase press release via Business Wire, 2026-01-28 — to match the U.S. government's $1,000 contribution",
+       "url": "https://www.nasdaq.com/press-release/jpmorganchase-match-us-governments-1000-contribution-trump-accounts-employees"
+      },
+      {
+       "tier": "secondary",
+       "label": "Reuters, 2026-01-28 — JPMorgan also said it will match the one-time $1,000 contribution",
+       "url": "https://www.reuters.com/business/finance/bofa-match-us-governments-pilot-contribution-trump-accounts-memo-says-2026-01-28/"
+      }
+     ],
+     "gaps": [
+      "Whether the match applies to part-time employees",
+      "Whether the deposit is automatic after the account is claimed",
+      "Vesting"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bank-of-america",
+   "name": "Bank of America",
+   "nameShort": "BofA",
+   "aliases": [
+    "BAC",
+    "BofA",
+    "Bank of America Corp",
+    "Merrill"
+   ],
+   "type": "employer",
+   "industry": "bank",
+   "hqState": "NC",
+   "status": "live",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-11-29",
+   "confidence": "reported",
+   "summary": "$1,000 match for employees' children under 18, plus pre-tax payroll deductions for contributions.",
+   "offers": [
+    {
+     "id": "bofa-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "dollar_per_dollar",
+     "matchAmount": 1000,
+     "matchFormula": "$1,000 match plus pre-tax payroll deduction option",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": "under_18",
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": "payroll_deduction",
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Reuters, 2026-01-28 — BofA memo: will match the $1,000 and allow pre-tax payroll deductions",
+       "url": "https://www.reuters.com/business/finance/bofa-match-us-governments-pilot-contribution-trump-accounts-memo-says-2026-01-28/"
+      }
+     ],
+     "gaps": [
+      "Whether the payroll deduction route is separate from the $1,000 match or an alternative to it",
+      "Vesting",
+      "Whether the match is per child or capped per employee"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "wells-fargo",
+   "name": "Wells Fargo",
+   "nameShort": "Wells Fargo",
+   "aliases": [
+    "WFC",
+    "Wells"
+   ],
+   "type": "employer",
+   "industry": "bank",
+   "hqState": "CA",
+   "status": "live",
+   "firstAnnounced": "2026-01-01",
+   "lastVerified": "2026-11-29",
+   "confidence": "reported",
+   "summary": "$1,000 match on employee contributions, reported in January 2026.",
+   "offers": [
+    {
+     "id": "wfc-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "dollar_per_dollar",
+     "matchAmount": 1000,
+     "matchFormula": "$1,000 match",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Reuters, 2026-01-28 — Wells Fargo memo: will match the $1,000 contribution for eligible employees' families",
+       "url": "https://www.reuters.com/business/finance/bofa-match-us-governments-pilot-contribution-trump-accounts-memo-says-2026-01-28/"
+      }
+     ],
+     "gaps": [
+      "Child age or birth-year restriction",
+      "Claim process",
+      "Whether the match follows the federal born-2025–2028 cohort"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "charles-schwab",
+   "name": "Charles Schwab",
+   "nameShort": "Schwab",
+   "aliases": [
+    "SCHW",
+    "Schwab",
+    "Charles Schwab Corporation"
+   ],
+   "type": "employer",
+   "industry": "brokerage",
+   "hqState": "TX",
+   "status": "live",
+   "firstAnnounced": "2025-12-24",
+   "lastVerified": "2026-11-29",
+   "confidence": "reported",
+   "summary": "$1,000 match for employees' children, announced December 2025. Schwab does not currently offer a consumer Trump Account product.",
+   "offers": [
+    {
+     "id": "schw-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "dollar_per_dollar",
+     "matchAmount": 1000,
+     "matchFormula": "Matches the $1,000 federal contribution",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "PlanAdviser, 2026-01 — Schwab among firms pledging to match the $1,000 contribution",
+       "url": "http://planadviser.com/russell-investments-ici-join-blackrock-charles-schwab-among-those-announcing-trump-account-contribution-plans/"
+      },
+      {
+       "tier": "secondary",
+       "label": "Dollars Ahead, 2026-10-10 — Schwab has no Trump account product page; rollover rules still in progress",
+       "url": "https://dollarsahead.com/trump-account-transfer"
+      },
+      {
+       "tier": "secondary",
+       "label": "CNBC, 2026-01-25 — “Trump accounts get supercharged by employer matches” (names this employer)",
+       "url": "https://www.cnbc.com/2026/01/25/trump-accounts-employer-matches.html"
+      }
+     ],
+     "gaps": [
+      "Child eligibility scope",
+      "Claim process",
+      "Whether the match survives if the family later rolls the account to another custodian"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "blackrock",
+   "name": "BlackRock",
+   "nameShort": "BlackRock",
+   "aliases": [
+    "BLK",
+    "BlackRock Inc"
+   ],
+   "type": "employer",
+   "industry": "asset manager",
+   "hqState": "NY",
+   "status": "live",
+   "firstAnnounced": "2025-12-24",
+   "lastVerified": "2026-11-29",
+   "confidence": "confirmed",
+   "summary": "$1,000 match for eligible U.S. employees' children, confirmed in BlackRock's own newsroom. Two iShares ETFs were also selected as program investment options.",
+   "offers": [
+    {
+     "id": "blk-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "dollar_per_dollar",
+     "matchAmount": 1000,
+     "matchFormula": "$1,000 match",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "primary",
+       "label": "BlackRock newsroom press release, 2026 — 'In December, BlackRock committed to matching the federal government's $1,000 contribution'",
+       "url": "https://www.blackrock.com/corporate/newsroom/press-releases/article/corporate-one/press-releases/us-treasury-selects-blackrock-funds-for-trump-accounts"
+      },
+      {
+       "tier": "secondary",
+       "label": "InvestmentNews, 2025-12-24 (via ModernWallet employer tracker) — BlackRock $1,000 match",
+       "url": "https://www.themodernwallet.com/guides/trump-account-employer-contributions"
+      },
+      {
+       "tier": "secondary",
+       "label": "CNBC, 2026-01-25 — “Trump accounts get supercharged by employer matches” (names this employer)",
+       "url": "https://www.cnbc.com/2026/01/25/trump-accounts-employer-matches.html"
+      }
+     ],
+     "gaps": [
+      "Child eligibility scope",
+      "Claim process",
+      "Vesting"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "micron",
+   "name": "Micron Technology",
+   "nameShort": "Micron",
+   "aliases": [
+    "MU",
+    "Micron",
+    "Micron Technology Inc"
+   ],
+   "type": "employer",
+   "industry": "semiconductor",
+   "hqState": "ID",
+   "status": "live",
+   "firstAnnounced": "2026-06-30",
+   "lastVerified": "2026-11-29",
+   "confidence": "confirmed",
+   "summary": "$250 million commitment: up to $1,000 employee match per child under 18, plus a one-time $250 community seed in seven operating states.",
+   "offers": [
+    {
+     "id": "mu-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "dollar_per_dollar",
+     "matchAmount": 1000,
+     "matchFormula": "Employee matching benefit for contributions up to $1,000 per child under 18",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": "under_18",
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "primary",
+       "label": "Micron press release, 2026-06-30 — $250 million investment in Trump Accounts, reaching 1 million children",
+       "url": "https://www.moomoo.com/news/post/72266412/micron-announces-250-million-investment-in-trump-accounts-reaching-1"
+      }
+     ],
+     "gaps": [
+      "Whether the employee match is capped per child or per employee",
+      "Vesting",
+      "How the separate $250 community seed is claimed in the seven eligible states"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "intel",
+   "name": "Intel",
+   "nameShort": "Intel",
+   "aliases": [
+    "INTC",
+    "Intel Corp",
+    "Intel Corporation"
+   ],
+   "type": "employer",
+   "industry": "semiconductor",
+   "hqState": "CA",
+   "status": "live",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-11-29",
+   "confidence": "confirmed",
+   "summary": "Matches the federal $1,000 contribution for employees' children, announced January 2026.",
+   "offers": [
+    {
+     "id": "intc-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "federal_seed_match",
+     "matchAmount": 1000,
+     "matchFormula": "Matches the U.S. government's $1,000 contribution under the 530A program",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": "U.S. employees",
+     "minTenureMonths": null,
+     "childEligibility": "born_2025_2028",
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "primary",
+       "label": "Intel Newsroom — “Intel to Match Federal Contributions Under Trump Accounts Program for Employees’ Families”",
+       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-to-match-federal-contributions-under-trump-accounts-program-for-employees-families.html"
+      },
+      {
+       "tier": "secondary",
+       "label": "The Hill, 2026-01-28 (via ModernWallet employer tracker) — Intel $1,000 match",
+       "url": "https://www.themodernwallet.com/guides/trump-account-employer-contributions"
+      }
+     ],
+     "gaps": [
+      "Child eligibility scope",
+      "Claim process",
+      "Vesting"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "nvidia",
+   "name": "Nvidia",
+   "nameShort": "Nvidia",
+   "aliases": [
+    "NVDA",
+    "NVIDIA Corp"
+   ],
+   "type": "employer",
+   "industry": "semiconductor",
+   "hqState": "CA",
+   "status": "live",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-11-29",
+   "confidence": "reported",
+   "summary": "Matches the government deposit for employees' children, announced January 2026.",
+   "offers": [
+    {
+     "id": "nvda-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "dollar_per_dollar",
+     "matchAmount": 1000,
+     "matchFormula": "Matches the government deposit",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "The Hill via Yahoo Finance, 2026-01-28 (via ModernWallet employer tracker) — Nvidia matches the government deposit",
+       "url": "https://www.themodernwallet.com/guides/trump-account-employer-contributions"
+      }
+     ],
+     "gaps": [
+      "Whether the match is capped per child as well as per employee",
+      "Child eligibility scope",
+      "Claim process"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "goldman-sachs",
+   "name": "Goldman Sachs",
+   "nameShort": "Goldman",
+   "aliases": [
+    "GS",
+    "Goldman",
+    "Goldman Sachs Group"
+   ],
+   "type": "employer",
+   "industry": "bank",
+   "hqState": "NY",
+   "status": "live",
+   "firstAnnounced": "2026-07-02",
+   "lastVerified": "2026-11-29",
+   "confidence": "confirmed",
+   "summary": "One-time $1,000 contribution for employees' children born 2025–2028, announced July 2026.",
+   "offers": [
+    {
+     "id": "gs-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "federal_seed_match",
+     "matchAmount": 1000,
+     "matchFormula": "Matches the $1,000 federal seed contribution for eligible children of U.S. employees",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": "U.S. employees with eligible children",
+     "minTenureMonths": null,
+     "childEligibility": "born_2025_2028",
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "primary",
+       "label": "Goldman Sachs press release, 2026-07-02 — “Goldman Sachs Contributes to ‘Trump Accounts’ for Children of Its Employees”",
+       "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/gs-contributes-to-trump-accounts-for-children-of-its-employees"
+      },
+      {
+       "tier": "secondary",
+       "label": "Fox Business, 2026-07-02 (via ModernWallet employer tracker) — Goldman Sachs one-time $1,000",
+       "url": "https://www.themodernwallet.com/guides/trump-account-employer-contributions"
+      }
+     ],
+     "gaps": [
+      "Claim process",
+      "Vesting",
+      "Whether the contribution repeats in later plan years"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dell-foundation",
+   "name": "Michael and Susan Dell Foundation",
+   "nameShort": "Dell Foundation",
+   "aliases": [
+    "Michael Dell",
+    "Susan Dell",
+    "Dell",
+    "Dell Technologies"
+   ],
+   "type": "philanthropy",
+   "industry": null,
+   "hqState": "TX",
+   "status": "live",
+   "firstAnnounced": "2025-12-01",
+   "lastVerified": "2026-11-29",
+   "confidence": "disputed",
+   "summary": "$6.25 billion pledge granting $250 to roughly 25 million children, targeted by ZIP-level income. Published sources disagree on the income threshold and the age cutoff.",
+   "grants": [
+    {
+     "id": "dell-250",
+     "grantType": "zip_cohort",
+     "valueAmount": 250,
+     "valueShares": null,
+     "ticker": null,
+     "cohortBirthFrom": 2016,
+     "cohortBirthTo": 2024,
+     "geoRule": "zip_mfi_below",
+     "zipMfiThreshold": 118000,
+     "autoDeposit": true,
+     "notifyChannel": "app",
+     "claimDeadline": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "FinanceFeeds, 2026-10 — $250 for children born 2016–2024 in ZIPs with median family income at or below $118,000",
+       "url": null
+      },
+      {
+       "tier": "secondary",
+       "label": "TheStreet via AOL, 2026-10-21 — $250 to the first 25 million children age 10 and under in ZIPs below $150,000 median income",
+       "url": "https://www.aol.com/articles/101-donors-back-trump-accounts-175000000.html"
+      }
+     ],
+     "gaps": [
+      "The full eligible ZIP list is not published as a downloadable file",
+      "Whether the military-base ZIP carve-out uses the same income rule"
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "field": "zipMfiThreshold",
+     "values": [
+      "118000",
+      "150000"
+     ]
+    },
+    {
+     "field": "cohort",
+     "values": [
+      "born 2016–2024",
+      "age 10 and under"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "spacex",
+   "name": "SpaceX",
+   "nameShort": "SpaceX",
+   "aliases": [
+    "SPCX",
+    "Space Exploration Technologies",
+    "Elon Musk"
+   ],
+   "type": "philanthropy",
+   "industry": "aerospace",
+   "hqState": "TX",
+   "status": "announced",
+   "firstAnnounced": "2026-11-25",
+   "lastVerified": "2026-11-29",
+   "confidence": "reported",
+   "summary": "One Class A share donated by the company to every active Trump Account, plus one share personally from Elon Musk — two shares per child. Transfer expected in December 2026.",
+   "grants": [
+    {
+     "id": "spacex-shares",
+     "grantType": "stock",
+     "valueAmount": null,
+     "valueShares": 2,
+     "ticker": "SPCX",
+     "cohortBirthFrom": null,
+     "cohortBirthTo": null,
+     "geoRule": "national",
+     "zipMfiThreshold": null,
+     "autoDeposit": true,
+     "notifyChannel": "app",
+     "claimDeadline": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Reuters, 2026-11-26 — Musk pledges two SpaceX shares for every US child",
+       "url": null
+      },
+      {
+       "tier": "secondary",
+       "label": "CBS News, 2026-11-26 — Musk and SpaceX pledge two shares per U.S. child",
+       "url": null
+      },
+      {
+       "tier": "primary",
+       "label": "SpaceX investor relations — SpaceX to Invest in the Next Generation of Americans",
+       "url": null
+      },
+      {
+       "tier": "secondary",
+       "label": "CNBC, 2026-11-24 — Gwynne Shotwell to donate ~2 million SpaceX shares; Musk post on one share per child",
+       "url": "https://www.cnbc.com/2026/11/24/trump-accounts-family-contributions-billion.html"
+      }
+     ],
+     "gaps": [
+      "Whether 'active account' means claimed, funded, or auto-enrolled",
+      "Whether the shares are withheld for children whose accounts are unclaimed at transfer",
+      "Musk's personal share is tied to a lock-up expiring June 2027 — timing of that second share is unconfirmed",
+      "Tax treatment at deposit is unaddressed in public guidance"
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "field": "grants.spacex-shares.valueShares",
+     "values": [
+      "2 shares per child (this file)",
+      "1 share per child (Musk post, via CNBC 2026-11-24)"
+     ],
+     "note": "The share count per child is unresolved. Two separate announcements may be conflated."
+    }
+   ]
+  },
+  {
+   "slug": "us-treasury",
+   "name": "U.S. Treasury",
+   "nameShort": "Treasury",
+   "aliases": [
+    "Treasury",
+    "IRS",
+    "trumpaccounts.gov",
+    "federal government",
+    "530A pilot"
+   ],
+   "type": "government",
+   "industry": null,
+   "hqState": null,
+   "status": "live",
+   "firstAnnounced": "2026-07-04",
+   "lastVerified": "2026-11-29",
+   "confidence": "confirmed",
+   "summary": "One-time $1,000 pilot contribution for eligible children born January 1, 2025 through December 31, 2028. Requires a Form 4547 election.",
+   "grants": [
+    {
+     "id": "treasury-1000",
+     "grantType": "seed",
+     "valueAmount": 1000,
+     "valueShares": null,
+     "ticker": null,
+     "cohortBirthFrom": 2025,
+     "cohortBirthTo": 2028,
+     "geoRule": "national",
+     "zipMfiThreshold": null,
+     "autoDeposit": false,
+     "notifyChannel": "irsa_account",
+     "claimDeadline": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "primary",
+       "label": "IRS — How to claim Trump Account seed money for your child (Form 4547)",
+       "url": "https://www.irs.gov/newsroom/heres-how-to-claim-trump-account-seed-money-for-your-child"
+      }
+     ],
+     "gaps": [
+      "Processing times for elections filed through the app versus paper Form 4547",
+      "Whether the pilot contribution can be claimed after the account is rolled to another custodian"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "robinhood",
+   "name": "Robinhood",
+   "nameShort": "Robinhood",
+   "aliases": [
+    "HOOD",
+    "Robinhood Securities",
+    "Robinhood app"
+   ],
+   "type": "broker",
+   "industry": null,
+   "hqState": "CA",
+   "status": "live",
+   "firstAnnounced": "2026-04-06",
+   "lastVerified": "2026-11-29",
+   "confidence": "confirmed",
+   "summary": "Initial trustee and brokerage for the program, and an employer matching $1,000 for its own staff. The consumer app is a white-label product built with BNY Mellon and Treasury.",
+   "offers": [
+    {
+     "id": "hood-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "dollar_per_dollar",
+     "matchAmount": 1000,
+     "matchFormula": "$1,000 match for eligible employees' children",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-11-29",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "InvestmentNews, 2025-12-24 (via ModernWallet employer tracker) — Robinhood $1,000 match for eligible employees' children",
+       "url": "https://www.themodernwallet.com/guides/trump-account-employer-contributions"
+      },
+      {
+       "tier": "secondary",
+       "label": "CNBC, 2026-01-25 — “Trump accounts get supercharged by employer matches” (names this employer)",
+       "url": "https://www.cnbc.com/2026/01/25/trump-accounts-employer-matches.html"
+      }
+     ],
+     "gaps": [
+      "Child eligibility scope",
+      "Whether employees of Robinhood subsidiaries qualify"
+     ]
+    }
+   ],
+   "custodian": {
+    "holds530a": true,
+    "acceptsRollover": "yes",
+    "opensNewAccount": true,
+    "isInitialTrustee": true,
+    "feeAnnual": 0,
+    "expenseRatioMax": 0.001,
+    "rolloverEta": "Available — trustee-to-trustee transfers permitted under IRS Notice 2025-68",
+    "verifiedAt": "2026-11-29",
+    "sources": [
+     {
+      "tier": "secondary",
+      "label": "Dollars Ahead, 2026-10-10 — Can you move a Trump account to Fidelity, Vanguard or Schwab?",
+      "url": "https://dollarsahead.com/trump-account-transfer"
+     }
+    ],
+    "gaps": [
+     "Whether a funded account can be reopened at Robinhood after a rollover out"
+    ]
+   }
+  },
+  {
+   "slug": "citigroup",
+   "name": "Citigroup",
+   "nameShort": "Citi",
+   "aliases": [
+    "Citi",
+    "C",
+    "Citibank",
+    "Citigroup Inc"
+   ],
+   "type": "employer",
+   "industry": "banking",
+   "hqState": "NY",
+   "status": "announced",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-12-01",
+   "confidence": "reported",
+   "summary": "Announced a $1,000 match of the federal seed contribution for eligible U.S. employees' children born 2025–2028.",
+   "offers": [
+    {
+     "id": "citi-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "federal_seed_match",
+     "matchAmount": 1000,
+     "matchFormula": "Matches the $1,000 federal seed deposit for eligible U.S. employees' children born 2025–2028",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": "Eligible U.S. employees",
+     "minTenureMonths": null,
+     "childEligibility": "Born Jan 1, 2025 – Dec 31, 2028",
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-12-01",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Fox Business / ATR tracker, 2026 — Citigroup matches $1,000 federal Trump Account seed",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Minimum tenure requirement",
+      "Whether enrollment is automatic or requires a benefits portal claim",
+      "Vesting schedule",
+      "Direct primary link to Citi newsroom release"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "morgan-stanley",
+   "name": "Morgan Stanley",
+   "nameShort": "Morgan Stanley",
+   "aliases": [
+    "MS",
+    "Morgan Stanley & Co"
+   ],
+   "type": "employer",
+   "industry": "banking",
+   "hqState": "NY",
+   "status": "announced",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-12-01",
+   "confidence": "reported",
+   "summary": "Announced a $1,000 employer match mirroring the federal seed deposit for eligible U.S. employees' children born 2025–2028.",
+   "offers": [
+    {
+     "id": "ms-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "federal_seed_match",
+     "matchAmount": 1000,
+     "matchFormula": "Matches the $1,000 federal seed deposit for eligible U.S. employees' children born 2025–2028",
+     "capPerChildYear": 1000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": "Eligible U.S. employees",
+     "minTenureMonths": null,
+     "childEligibility": "Born Jan 1, 2025 – Dec 31, 2028",
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-12-01",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "TheStreet / ATR tracker, 2026 — Morgan Stanley $1,000 Trump Account match",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Minimum tenure requirement",
+      "Claim method and deadline",
+      "Vesting schedule",
+      "Direct primary link to Morgan Stanley benefits documentation"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "amazon",
+   "name": "Amazon",
+   "nameShort": "Amazon",
+   "aliases": [
+    "AMZN",
+    "Amazon.com",
+    "AWS"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "WA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Amazon has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "walmart",
+   "name": "Walmart",
+   "nameShort": "Walmart",
+   "aliases": [
+    "WMT",
+    "Walmart Inc",
+    "Sam's Club"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "AR",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Walmart has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "apple",
+   "name": "Apple",
+   "nameShort": "Apple",
+   "aliases": [
+    "AAPL",
+    "Apple Inc"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Apple has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "microsoft",
+   "name": "Microsoft",
+   "nameShort": "Microsoft",
+   "aliases": [
+    "MSFT",
+    "Microsoft Corp"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "WA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Microsoft has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "google",
+   "name": "Google",
+   "nameShort": "Google",
+   "aliases": [
+    "GOOG",
+    "GOOGL",
+    "Alphabet"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Google has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "meta",
+   "name": "Meta",
+   "nameShort": "Meta",
+   "aliases": [
+    "META",
+    "Facebook",
+    "Meta Platforms"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Meta has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "costco",
+   "name": "Costco",
+   "nameShort": "Costco",
+   "aliases": [
+    "COST",
+    "Costco Wholesale"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "WA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Costco has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "target",
+   "name": "Target",
+   "nameShort": "Target",
+   "aliases": [
+    "TGT",
+    "Target Corp"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "MN",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Target has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "home-depot",
+   "name": "The Home Depot",
+   "nameShort": "The Home Depot",
+   "aliases": [
+    "HD",
+    "Home Depot"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "GA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, The Home Depot has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "lowes",
+   "name": "Lowe's",
+   "nameShort": "Lowe's",
+   "aliases": [
+    "LOW",
+    "Lowes"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "NC",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Lowe's has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "starbucks",
+   "name": "Starbucks",
+   "nameShort": "Starbucks",
+   "aliases": [
+    "SBUX",
+    "Starbucks Coffee"
+   ],
+   "type": "employer",
+   "industry": "food & beverage",
+   "hqState": "WA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Starbucks has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "mcdonalds",
+   "name": "McDonald's",
+   "nameShort": "McDonald's",
+   "aliases": [
+    "MCD",
+    "McDonalds"
+   ],
+   "type": "employer",
+   "industry": "food & beverage",
+   "hqState": "IL",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, McDonald's has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "netflix",
+   "name": "Netflix",
+   "nameShort": "Netflix",
+   "aliases": [
+    "NFLX"
+   ],
+   "type": "employer",
+   "industry": "media & tech",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Netflix has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "oracle",
+   "name": "Oracle",
+   "nameShort": "Oracle",
+   "aliases": [
+    "ORCL",
+    "Oracle Corp"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "TX",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Oracle has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "salesforce",
+   "name": "Salesforce",
+   "nameShort": "Salesforce",
+   "aliases": [
+    "CRM"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Salesforce has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "ibm",
+   "name": "IBM",
+   "nameShort": "IBM",
+   "aliases": [
+    "International Business Machines"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "NY",
+   "status": "announced",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-12-06",
+   "confidence": "reported",
+   "summary": "Reported commitment: $1,000 employer contribution for eligible U.S. employees' children, plus an additional $1,000 match when parents contribute $4,000+ within 24 months of birth.",
+   "offers": [
+    {
+     "id": "ibm-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "tiered_match",
+     "matchAmount": 1000,
+     "matchFormula": "$1,000 contribution + additional $1,000 match if parents contribute $4,000+ within 24 months of birth",
+     "capPerChildYear": 2000,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": "Eligible U.S. employees",
+     "minTenureMonths": null,
+     "childEligibility": "Eligible newborn / minor children",
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-12-06",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Business Insider / Americans for Tax Reform (ATR) tracker, 2026 — IBM Trump Account contribution & match commitment",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Minimum tenure requirement",
+      "Exact enrollment window and HR portal claim process",
+      "Vesting schedule",
+      "Direct primary link to IBM newsroom / benefits document"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "united-airlines",
+   "name": "United Airlines",
+   "nameShort": "United Airlines",
+   "aliases": [
+    "UAL",
+    "United"
+   ],
+   "type": "employer",
+   "industry": "airline",
+   "hqState": "IL",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, United Airlines has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "southwest-airlines",
+   "name": "Southwest Airlines",
+   "nameShort": "Southwest Airlines",
+   "aliases": [
+    "LUV",
+    "Southwest"
+   ],
+   "type": "employer",
+   "industry": "airline",
+   "hqState": "TX",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Southwest Airlines has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "ups",
+   "name": "UPS",
+   "nameShort": "UPS",
+   "aliases": [
+    "United Parcel Service"
+   ],
+   "type": "employer",
+   "industry": "logistics",
+   "hqState": "GA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, UPS has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "fedex",
+   "name": "FedEx",
+   "nameShort": "FedEx",
+   "aliases": [
+    "FDX",
+    "Federal Express"
+   ],
+   "type": "employer",
+   "industry": "logistics",
+   "hqState": "TN",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, FedEx has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "unitedhealth-group",
+   "name": "UnitedHealth Group",
+   "nameShort": "UnitedHealth Group",
+   "aliases": [
+    "UNH",
+    "Optum",
+    "UnitedHealthcare"
+   ],
+   "type": "employer",
+   "industry": "healthcare",
+   "hqState": "MN",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, UnitedHealth Group has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "ford",
+   "name": "Ford Motor Company",
+   "nameShort": "Ford Motor Company",
+   "aliases": [
+    "F",
+    "Ford"
+   ],
+   "type": "employer",
+   "industry": "automotive",
+   "hqState": "MI",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, Ford Motor Company has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "general-motors",
+   "name": "General Motors",
+   "nameShort": "General Motors",
+   "aliases": [
+    "GM",
+    "Chevy"
+   ],
+   "type": "employer",
+   "industry": "automotive",
+   "hqState": "MI",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-01",
+   "confidence": "unannounced",
+   "summary": "As of Dec 1, 2026, General Motors has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "tesla",
+   "name": "Tesla",
+   "nameShort": "Tesla",
+   "aliases": [
+    "TSLA",
+    "Tesla Motors"
+   ],
+   "type": "employer",
+   "industry": "automotive & tech",
+   "hqState": "TX",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Tesla has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "att",
+   "name": "AT&T",
+   "nameShort": "AT&T",
+   "aliases": [
+    "T",
+    "ATT"
+   ],
+   "type": "employer",
+   "industry": "telecom",
+   "hqState": "TX",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, AT&T has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "verizon",
+   "name": "Verizon",
+   "nameShort": "Verizon",
+   "aliases": [
+    "VZ",
+    "Verizon Wireless"
+   ],
+   "type": "employer",
+   "industry": "telecom",
+   "hqState": "NY",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Verizon has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "t-mobile",
+   "name": "T-Mobile",
+   "nameShort": "T-Mobile",
+   "aliases": [
+    "TMUS",
+    "TMobile"
+   ],
+   "type": "employer",
+   "industry": "telecom",
+   "hqState": "WA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, T-Mobile has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "comcast",
+   "name": "Comcast",
+   "nameShort": "Comcast",
+   "aliases": [
+    "CMCSA",
+    "Xfinity",
+    "NBCUniversal"
+   ],
+   "type": "employer",
+   "industry": "telecom & media",
+   "hqState": "PA",
+   "status": "announced",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-12-06",
+   "confidence": "reported",
+   "summary": "Listed on the Americans for Tax Reform (ATR) corporate tracker as having committed to a Section 530A Trump Account employer contribution or matching program. Exact plan terms and claim steps have not yet been published in a primary benefits filing.",
+   "offers": [
+    {
+     "id": "comcast-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "committed_terms_pending",
+     "matchAmount": null,
+     "matchFormula": "Publicly listed as committed (exact dollar amount and formula pending primary documentation)",
+     "capPerChildYear": null,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-12-06",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Americans for Tax Reform (ATR) corporate tracker, 2026 — Section 530A Trump Accounts participating employer list",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Exact match dollar amount per child",
+      "Employee eligibility class and minimum tenure",
+      "Claim method and deadline",
+      "Direct primary link to company newsroom or HR benefits portal"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "charter-communications",
+   "name": "Charter Communications",
+   "nameShort": "Charter Communications",
+   "aliases": [
+    "CHTR",
+    "Spectrum"
+   ],
+   "type": "employer",
+   "industry": "telecom",
+   "hqState": "CT",
+   "status": "announced",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-12-06",
+   "confidence": "reported",
+   "summary": "Listed on the Americans for Tax Reform (ATR) corporate tracker as having committed to a Section 530A Trump Account employer contribution or matching program. Exact plan terms and claim steps have not yet been published in a primary benefits filing.",
+   "offers": [
+    {
+     "id": "charter-communications-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "committed_terms_pending",
+     "matchAmount": null,
+     "matchFormula": "Publicly listed as committed (exact dollar amount and formula pending primary documentation)",
+     "capPerChildYear": null,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-12-06",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Americans for Tax Reform (ATR) corporate tracker, 2026 — Section 530A Trump Accounts participating employer list",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Exact match dollar amount per child",
+      "Employee eligibility class and minimum tenure",
+      "Claim method and deadline",
+      "Direct primary link to company newsroom or HR benefits portal"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cisco",
+   "name": "Cisco",
+   "nameShort": "Cisco",
+   "aliases": [
+    "CSCO",
+    "Cisco Systems"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Cisco has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "adobe",
+   "name": "Adobe",
+   "nameShort": "Adobe",
+   "aliases": [
+    "ADBE",
+    "Adobe Inc"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Adobe has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "intuit",
+   "name": "Intuit",
+   "nameShort": "Intuit",
+   "aliases": [
+    "INTU",
+    "TurboTax",
+    "QuickBooks"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Intuit has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "paypal",
+   "name": "PayPal",
+   "nameShort": "PayPal",
+   "aliases": [
+    "PYPL",
+    "Venmo"
+   ],
+   "type": "employer",
+   "industry": "fintech",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, PayPal has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "uber",
+   "name": "Uber",
+   "nameShort": "Uber",
+   "aliases": [
+    "UBER",
+    "Uber Technologies"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Uber has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "airbnb",
+   "name": "Airbnb",
+   "nameShort": "Airbnb",
+   "aliases": [
+    "ABNB"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Airbnb has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "amd",
+   "name": "AMD",
+   "nameShort": "AMD",
+   "aliases": [
+    "Advanced Micro Devices"
+   ],
+   "type": "employer",
+   "industry": "semiconductor",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, AMD has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "broadcom",
+   "name": "Broadcom",
+   "nameShort": "Broadcom",
+   "aliases": [
+    "AVGO"
+   ],
+   "type": "employer",
+   "industry": "semiconductor",
+   "hqState": "CA",
+   "status": "announced",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-12-06",
+   "confidence": "reported",
+   "summary": "Listed on the Americans for Tax Reform (ATR) corporate tracker as having committed to a Section 530A Trump Account employer contribution or matching program. Exact plan terms and claim steps have not yet been published in a primary benefits filing.",
+   "offers": [
+    {
+     "id": "broadcom-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "committed_terms_pending",
+     "matchAmount": null,
+     "matchFormula": "Publicly listed as committed (exact dollar amount and formula pending primary documentation)",
+     "capPerChildYear": null,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-12-06",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Americans for Tax Reform (ATR) corporate tracker, 2026 — Section 530A Trump Accounts participating employer list",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Exact match dollar amount per child",
+      "Employee eligibility class and minimum tenure",
+      "Claim method and deadline",
+      "Direct primary link to company newsroom or HR benefits portal"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "qualcomm",
+   "name": "Qualcomm",
+   "nameShort": "Qualcomm",
+   "aliases": [
+    "QCOM"
+   ],
+   "type": "employer",
+   "industry": "semiconductor",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Qualcomm has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "texas-instruments",
+   "name": "Texas Instruments",
+   "nameShort": "Texas Instruments",
+   "aliases": [
+    "TXN",
+    "TI"
+   ],
+   "type": "employer",
+   "industry": "semiconductor",
+   "hqState": "TX",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Texas Instruments has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "dell-technologies",
+   "name": "Dell Technologies",
+   "nameShort": "Dell Technologies",
+   "aliases": [
+    "DELL",
+    "Dell"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "TX",
+   "status": "announced",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-12-06",
+   "confidence": "reported",
+   "summary": "Listed on the Americans for Tax Reform (ATR) corporate tracker as having committed to a Section 530A Trump Account employer contribution or matching program. Exact plan terms and claim steps have not yet been published in a primary benefits filing.",
+   "offers": [
+    {
+     "id": "dell-technologies-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "committed_terms_pending",
+     "matchAmount": null,
+     "matchFormula": "Publicly listed as committed (exact dollar amount and formula pending primary documentation)",
+     "capPerChildYear": null,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-12-06",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Americans for Tax Reform (ATR) corporate tracker, 2026 — Section 530A Trump Accounts participating employer list",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Exact match dollar amount per child",
+      "Employee eligibility class and minimum tenure",
+      "Claim method and deadline",
+      "Direct primary link to company newsroom or HR benefits portal"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "hp",
+   "name": "HP Inc.",
+   "nameShort": "HP Inc.",
+   "aliases": [
+    "HPQ",
+    "Hewlett-Packard"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, HP Inc. has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "accenture",
+   "name": "Accenture",
+   "nameShort": "Accenture",
+   "aliases": [
+    "ACN"
+   ],
+   "type": "employer",
+   "industry": "consulting & tech",
+   "hqState": "NY",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Accenture has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "servicenow",
+   "name": "ServiceNow",
+   "nameShort": "ServiceNow",
+   "aliases": [
+    "NOW"
+   ],
+   "type": "employer",
+   "industry": "technology",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, ServiceNow has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "kroger",
+   "name": "Kroger",
+   "nameShort": "Kroger",
+   "aliases": [
+    "KR",
+    "The Kroger Co"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "OH",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Kroger has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "publix",
+   "name": "Publix",
+   "nameShort": "Publix",
+   "aliases": [
+    "Publix Super Markets"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "FL",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Publix has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "cvs-health",
+   "name": "CVS Health",
+   "nameShort": "CVS Health",
+   "aliases": [
+    "CVS",
+    "Aetna"
+   ],
+   "type": "employer",
+   "industry": "healthcare & retail",
+   "hqState": "RI",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, CVS Health has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "walgreens",
+   "name": "Walgreens",
+   "nameShort": "Walgreens",
+   "aliases": [
+    "WBA",
+    "Walgreens Boots Alliance"
+   ],
+   "type": "employer",
+   "industry": "healthcare & retail",
+   "hqState": "IL",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Walgreens has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "best-buy",
+   "name": "Best Buy",
+   "nameShort": "Best Buy",
+   "aliases": [
+    "BBY"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "MN",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Best Buy has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "nike",
+   "name": "Nike",
+   "nameShort": "Nike",
+   "aliases": [
+    "NKE"
+   ],
+   "type": "employer",
+   "industry": "consumer",
+   "hqState": "OR",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Nike has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "disney",
+   "name": "The Walt Disney Company",
+   "nameShort": "The Walt Disney Company",
+   "aliases": [
+    "DIS",
+    "Disney",
+    "ESPN"
+   ],
+   "type": "employer",
+   "industry": "media & entertainment",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, The Walt Disney Company has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "coca-cola",
+   "name": "The Coca-Cola Company",
+   "nameShort": "The Coca-Cola Company",
+   "aliases": [
+    "KO",
+    "Coca-Cola",
+    "Coke"
+   ],
+   "type": "employer",
+   "industry": "food & beverage",
+   "hqState": "GA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, The Coca-Cola Company has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "pepsico",
+   "name": "PepsiCo",
+   "nameShort": "PepsiCo",
+   "aliases": [
+    "PEP",
+    "Pepsi",
+    "Frito-Lay"
+   ],
+   "type": "employer",
+   "industry": "food & beverage",
+   "hqState": "NY",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, PepsiCo has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "procter-and-gamble",
+   "name": "Procter & Gamble",
+   "nameShort": "Procter & Gamble",
+   "aliases": [
+    "PG",
+    "P&G"
+   ],
+   "type": "employer",
+   "industry": "consumer",
+   "hqState": "OH",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Procter & Gamble has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "chipotle",
+   "name": "Chipotle",
+   "nameShort": "Chipotle",
+   "aliases": [
+    "CMG",
+    "Chipotle Mexican Grill"
+   ],
+   "type": "employer",
+   "industry": "food & beverage",
+   "hqState": "CA",
+   "status": "announced",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-12-06",
+   "confidence": "reported",
+   "summary": "Listed on the Americans for Tax Reform (ATR) corporate tracker as having committed to a Section 530A Trump Account employer contribution or matching program. Exact plan terms and claim steps have not yet been published in a primary benefits filing.",
+   "offers": [
+    {
+     "id": "chipotle-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "committed_terms_pending",
+     "matchAmount": null,
+     "matchFormula": "Publicly listed as committed (exact dollar amount and formula pending primary documentation)",
+     "capPerChildYear": null,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-12-06",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Americans for Tax Reform (ATR) corporate tracker, 2026 — Section 530A Trump Accounts participating employer list",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Exact match dollar amount per child",
+      "Employee eligibility class and minimum tenure",
+      "Claim method and deadline",
+      "Direct primary link to company newsroom or HR benefits portal"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "chick-fil-a",
+   "name": "Chick-fil-A",
+   "nameShort": "Chick-fil-A",
+   "aliases": [
+    "CFA"
+   ],
+   "type": "employer",
+   "industry": "food & beverage",
+   "hqState": "GA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Chick-fil-A has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "dollar-general",
+   "name": "Dollar General",
+   "nameShort": "Dollar General",
+   "aliases": [
+    "DG"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "TN",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Dollar General has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "autozone",
+   "name": "AutoZone",
+   "nameShort": "AutoZone",
+   "aliases": [
+    "AZO"
+   ],
+   "type": "employer",
+   "industry": "retail",
+   "hqState": "TN",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, AutoZone has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "johnson-and-johnson",
+   "name": "Johnson & Johnson",
+   "nameShort": "Johnson & Johnson",
+   "aliases": [
+    "JNJ",
+    "J&J"
+   ],
+   "type": "employer",
+   "industry": "healthcare",
+   "hqState": "NJ",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Johnson & Johnson has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "pfizer",
+   "name": "Pfizer",
+   "nameShort": "Pfizer",
+   "aliases": [
+    "PFE"
+   ],
+   "type": "employer",
+   "industry": "pharma",
+   "hqState": "NY",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Pfizer has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "merck",
+   "name": "Merck",
+   "nameShort": "Merck",
+   "aliases": [
+    "MRK",
+    "Merck & Co"
+   ],
+   "type": "employer",
+   "industry": "pharma",
+   "hqState": "NJ",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Merck has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "eli-lilly",
+   "name": "Eli Lilly",
+   "nameShort": "Eli Lilly",
+   "aliases": [
+    "LLY",
+    "Lilly"
+   ],
+   "type": "employer",
+   "industry": "pharma",
+   "hqState": "IN",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Eli Lilly has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "abbvie",
+   "name": "AbbVie",
+   "nameShort": "AbbVie",
+   "aliases": [
+    "ABBV"
+   ],
+   "type": "employer",
+   "industry": "pharma",
+   "hqState": "IL",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, AbbVie has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "elevance-health",
+   "name": "Elevance Health",
+   "nameShort": "Elevance Health",
+   "aliases": [
+    "ELV",
+    "Anthem"
+   ],
+   "type": "employer",
+   "industry": "healthcare",
+   "hqState": "IN",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Elevance Health has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "cigna",
+   "name": "The Cigna Group",
+   "nameShort": "The Cigna Group",
+   "aliases": [
+    "CI",
+    "Cigna"
+   ],
+   "type": "employer",
+   "industry": "healthcare",
+   "hqState": "CT",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, The Cigna Group has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "humana",
+   "name": "Humana",
+   "nameShort": "Humana",
+   "aliases": [
+    "HUM"
+   ],
+   "type": "employer",
+   "industry": "healthcare",
+   "hqState": "KY",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Humana has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "kaiser-permanente",
+   "name": "Kaiser Permanente",
+   "nameShort": "Kaiser Permanente",
+   "aliases": [
+    "Kaiser"
+   ],
+   "type": "employer",
+   "industry": "healthcare",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Kaiser Permanente has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "hca-healthcare",
+   "name": "HCA Healthcare",
+   "nameShort": "HCA Healthcare",
+   "aliases": [
+    "HCA"
+   ],
+   "type": "employer",
+   "industry": "healthcare",
+   "hqState": "TN",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, HCA Healthcare has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "state-farm",
+   "name": "State Farm",
+   "nameShort": "State Farm",
+   "aliases": [
+    "State Farm Insurance"
+   ],
+   "type": "employer",
+   "industry": "insurance",
+   "hqState": "IL",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, State Farm has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "progressive",
+   "name": "Progressive",
+   "nameShort": "Progressive",
+   "aliases": [
+    "PGR",
+    "Progressive Insurance"
+   ],
+   "type": "employer",
+   "industry": "insurance",
+   "hqState": "OH",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Progressive has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "boeing",
+   "name": "Boeing",
+   "nameShort": "Boeing",
+   "aliases": [
+    "BA",
+    "The Boeing Company"
+   ],
+   "type": "employer",
+   "industry": "aerospace",
+   "hqState": "VA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Boeing has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "lockheed-martin",
+   "name": "Lockheed Martin",
+   "nameShort": "Lockheed Martin",
+   "aliases": [
+    "LMT"
+   ],
+   "type": "employer",
+   "industry": "aerospace & defense",
+   "hqState": "MD",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Lockheed Martin has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "rtx",
+   "name": "RTX (Raytheon)",
+   "nameShort": "RTX (Raytheon)",
+   "aliases": [
+    "RTX",
+    "Raytheon",
+    "Pratt & Whitney"
+   ],
+   "type": "employer",
+   "industry": "aerospace & defense",
+   "hqState": "VA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, RTX (Raytheon) has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "exxonmobil",
+   "name": "ExxonMobil",
+   "nameShort": "ExxonMobil",
+   "aliases": [
+    "XOM",
+    "Exxon"
+   ],
+   "type": "employer",
+   "industry": "energy",
+   "hqState": "TX",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, ExxonMobil has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "chevron",
+   "name": "Chevron",
+   "nameShort": "Chevron",
+   "aliases": [
+    "CVX"
+   ],
+   "type": "employer",
+   "industry": "energy",
+   "hqState": "TX",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Chevron has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "visa",
+   "name": "Visa",
+   "nameShort": "Visa",
+   "aliases": [
+    "V",
+    "Visa Inc"
+   ],
+   "type": "employer",
+   "industry": "fintech",
+   "hqState": "CA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Visa has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "mastercard",
+   "name": "Mastercard",
+   "nameShort": "Mastercard",
+   "aliases": [
+    "MA"
+   ],
+   "type": "employer",
+   "industry": "fintech",
+   "hqState": "NY",
+   "status": "announced",
+   "firstAnnounced": "2026-01-28",
+   "lastVerified": "2026-12-06",
+   "confidence": "reported",
+   "summary": "Listed on the Americans for Tax Reform (ATR) corporate tracker as having committed to a Section 530A Trump Account employer contribution or matching program. Exact plan terms and claim steps have not yet been published in a primary benefits filing.",
+   "offers": [
+    {
+     "id": "mastercard-2026",
+     "offerKind": "employer_match",
+     "programYear": 2026,
+     "matchType": "committed_terms_pending",
+     "matchAmount": null,
+     "matchFormula": "Publicly listed as committed (exact dollar amount and formula pending primary documentation)",
+     "capPerChildYear": null,
+     "irsEmployerSublimit": true,
+     "countsToward5000": true,
+     "employeeEligibility": null,
+     "minTenureMonths": null,
+     "childEligibility": null,
+     "mustHaveAccount": true,
+     "claimRequired": null,
+     "claimMethod": null,
+     "claimDeadline": null,
+     "vesting": null,
+     "verifiedAt": "2026-12-06",
+     "sources": [
+      {
+       "tier": "secondary",
+       "label": "Americans for Tax Reform (ATR) corporate tracker, 2026 — Section 530A Trump Accounts participating employer list",
+       "url": null
+      }
+     ],
+     "gaps": [
+      "Exact match dollar amount per child",
+      "Employee eligibility class and minimum tenure",
+      "Claim method and deadline",
+      "Direct primary link to company newsroom or HR benefits portal"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "american-express",
+   "name": "American Express",
+   "nameShort": "American Express",
+   "aliases": [
+    "AXP",
+    "Amex"
+   ],
+   "type": "employer",
+   "industry": "banking",
+   "hqState": "NY",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, American Express has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "capital-one",
+   "name": "Capital One",
+   "nameShort": "Capital One",
+   "aliases": [
+    "COF"
+   ],
+   "type": "employer",
+   "industry": "banking",
+   "hqState": "VA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Capital One has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "fidelity",
+   "name": "Fidelity Investments",
+   "nameShort": "Fidelity Investments",
+   "aliases": [
+    "Fidelity"
+   ],
+   "type": "employer",
+   "industry": "asset management",
+   "hqState": "MA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Fidelity Investments has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "vanguard",
+   "name": "Vanguard",
+   "nameShort": "Vanguard",
+   "aliases": [
+    "The Vanguard Group"
+   ],
+   "type": "employer",
+   "industry": "asset management",
+   "hqState": "PA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, Vanguard has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "usps",
+   "name": "U.S. Postal Service (USPS)",
+   "nameShort": "U.S. Postal Service (USPS)",
+   "aliases": [
+    "USPS",
+    "Postal Service",
+    "Post Office"
+   ],
+   "type": "employer",
+   "industry": "public sector",
+   "hqState": "DC",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, U.S. Postal Service (USPS) has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "federal-employees",
+   "name": "U.S. Federal Employees",
+   "nameShort": "U.S. Federal Employees",
+   "aliases": [
+    "Federal Government",
+    "GS",
+    "OPM",
+    "TSP"
+   ],
+   "type": "employer",
+   "industry": "public sector",
+   "hqState": "DC",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, U.S. Federal Employees has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  },
+  {
+   "slug": "us-military",
+   "name": "U.S. Military (DoD)",
+   "nameShort": "U.S. Military (DoD)",
+   "aliases": [
+    "Military",
+    "Army",
+    "Navy",
+    "Air Force",
+    "Marines",
+    "DoD"
+   ],
+   "type": "employer",
+   "industry": "public sector",
+   "hqState": "VA",
+   "status": "not_announced",
+   "firstAnnounced": null,
+   "lastVerified": "2026-12-05",
+   "confidence": "unannounced",
+   "summary": "As of Dec 5, 2026, U.S. Military (DoD) has not publicly announced a Section 530A Trump Account employer match. Eligible employees' children born 2025–2028 can still claim the $1,000 federal pilot deposit independently.",
+   "offers": []
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-06",
+   "slug": "ibm",
+   "field": "status -> announced",
+   "change": "Corrected IBM from unannounced to announced ($1,000 contribution + $1,000 additional match for $4,000+ family contributions within 24 months)"
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "comcast",
+   "field": "status -> announced",
+   "change": "Corrected 6 ATR-listed employers (Broadcom, Charter Communications, Chipotle, Comcast, Dell Technologies, Mastercard) to announced (terms pending primary source)"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "tesla",
+   "field": "status",
+   "change": "Added 60 major U.S. employer & public-sector status pages (Tesla, Boeing, Disney, AT&T, Verizon, CVS, Fidelity, Vanguard, USPS, U.S. Military, etc.) — total database expanded to 100 providers"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "citigroup",
+   "field": "offers.citi-2026",
+   "change": "Added Citigroup $1,000 federal seed match (secondary coverage; primary release pending)"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "morgan-stanley",
+   "field": "offers.ms-2026",
+   "change": "Added Morgan Stanley $1,000 federal seed match (secondary coverage; primary release pending)"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "amazon",
+   "field": "status",
+   "change": "Added 23 Fortune 50 employer status pages (Amazon, Walmart, Apple, Microsoft, Google, Meta, Costco, Target, etc.) verified as not announced as of Dec 1, 2026"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "american-airlines",
+   "field": "offers.aa-2026",
+   "old": "dollar_per_dollar assumed, no primary, no links",
+   "new": "match-structure conflict recorded; primary source still missing"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "spacex",
+   "field": "grants.spacex-shares",
+   "old": "secondary sources with no links; share count unqualified",
+   "new": "CNBC 2026-11-24 link added; 1-vs-2 share conflict recorded"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "blackrock",
+   "field": "sources",
+   "old": "no clickable national citation",
+   "new": "CNBC 2026-01-25 national citation added"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "charles-schwab",
+   "field": "sources",
+   "old": "no clickable national citation",
+   "new": "CNBC 2026-01-25 national citation added"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "robinhood",
+   "field": "sources",
+   "old": "no clickable national citation",
+   "new": "CNBC 2026-01-25 national citation added"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "intel",
+   "field": "offers.intc-2026",
+   "old": "secondary aggregator only",
+   "new": "confirms federal seed match; primary Intel Newsroom release added"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "goldman-sachs",
+   "field": "offers.gs-2026",
+   "old": "matchType flat_dollar, secondary aggregator only",
+   "new": "confirms federal seed match; primary Goldman Sachs press release added"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "delta-air-lines",
+   "field": "offers.delta-2026",
+   "old": "matchType dollar_per_dollar, one undated secondary",
+   "new": "confirms federal seed match; primary Delta News Hub added; child eligibility born on/after 2025-01-01"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "micron",
+   "field": "offers.mu-2026",
+   "old": null,
+   "new": "add: $1,000 match + $250 community seed"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "jpmorgan-chase",
+   "field": "offers.jpm-2026",
+   "old": null,
+   "new": "add: $1,000 match, born 2025–2028"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "bank-of-america",
+   "field": "offers.bofa-2026",
+   "old": null,
+   "new": "add: $1,000 match, under 18"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "wells-fargo",
+   "field": "offers.wfc-2026",
+   "old": null,
+   "new": "add: $1,000 match"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "charles-schwab",
+   "field": "offers.schw-2026",
+   "old": null,
+   "new": "add: $1,000 match"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "blackrock",
+   "field": "offers.blk-2026",
+   "old": null,
+   "new": "add: $1,000 match"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "intel",
+   "field": "offers.intc-2026",
+   "old": null,
+   "new": "add: $1,000 match"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "nvidia",
+   "field": "offers.nvda-2026",
+   "old": null,
+   "new": "add: matches government deposit"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "goldman-sachs",
+   "field": "offers.gs-2026",
+   "old": null,
+   "new": "add: one-time $1,000"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "spacex",
+   "field": "grants.spacex-shares",
+   "old": null,
+   "new": "add: 2 shares SPCX per child"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "dell-foundation",
+   "field": "confidence",
+   "old": "confirmed",
+   "new": "disputed — income threshold and cohort conflict across sources"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "robinhood",
+   "field": "custodian.acceptsRollover",
+   "old": "unknown",
+   "new": "yes"
+  }
+ ]
+}
