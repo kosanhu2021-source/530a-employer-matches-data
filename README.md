@@ -1,20 +1,20 @@
 # Section 530A Trump Account Employer Matches & Grants Dataset (2026)
 
-Open, primary-source dataset tracking **100 U.S. employers, philanthropic grants, and government programs** for IRC Section 530A Trump Accounts.
+Open, primary-source dataset tracking **142 U.S. employers, philanthropic grants, and government programs** for IRC Section 530A Trump Accounts.
 
 - **Full Interactive Database & 51-State Guides:** [530AMatch.com](https://530amatch.com/)
 - **Free 18-Year Calculator & Eligibility Finder:** [TrumpAccountMatch.com](https://trumpaccountmatch.com/)
 
 ## What's Inside
 
-- `providers.json` — Structured JSON of 100 tracked employers, donor foundations (e.g., Michael & Susan Dell Foundation $250 ZIP grant), and federal pilot rules ($1,000 seed for 2025–2028 births).
+- `providers.json` — Structured JSON of 142 tracked employers, donor foundations (e.g., Michael & Susan Dell Foundation $250 ZIP grant), and federal pilot rules ($1,000 seed for 2025–2028 births).
 - Every announced record includes source URLs, verification dates, and statutory notes (IRC §530A & §128 $2,500/year tax-free employer sublimit).
 
 ## Key Resources
 
 | Resource | URL |
 | :--- | :--- |
-| 100-Employer Tracker (Cited Primary Sources) | https://530amatch.com/companies/ |
+| 142-Employer Tracker (Cited Primary Sources) | https://530amatch.com/companies/ |
 | All 50 States & D.C. 530A vs 529 Tax Guides | https://530amatch.com/states/ |
 | Dec. 31, 2026 Contribution Deadline Guide | https://530amatch.com/guides/dec-31-deadline/ |
 | 18-Year Compound Growth Calculator | https://trumpaccountmatch.com/calculator/ |
